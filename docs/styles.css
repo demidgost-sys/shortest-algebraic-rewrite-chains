@@ -5,6 +5,7 @@
   --ink: #172822;
   --muted: #455750;
   --line: #cbd7cf;
+  --control-line: #73867b;
   --accent: #225846;
   --accent-hover: #17402f;
   --focus: #1465a5;
@@ -87,7 +88,7 @@ button {
   padding: 0.5rem 0.75rem;
   background: var(--surface);
   color: var(--ink);
-  border: 1px solid var(--line);
+  border: 1px solid var(--control-line);
   border-radius: 0.5rem;
   cursor: pointer;
   font-size: 0.9375rem;
@@ -101,7 +102,7 @@ textarea {
   min-height: 9.75rem;
   resize: vertical;
   padding: 0.875rem;
-  border: 1px solid #8fa49a;
+  border: 1px solid var(--control-line);
   border-radius: 0.5rem;
   background: var(--paper);
   color: var(--ink);
