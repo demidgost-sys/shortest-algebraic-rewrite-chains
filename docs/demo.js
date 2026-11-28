@@ -31,12 +31,44 @@ if (typeof document !== "undefined") {
   const feedback = document.querySelector("#feedback");
   const trace = document.querySelector("#trace");
   const length = document.querySelector("#length");
-  const ruleLabels = {
-    assoc_left: "Regroup addition",
-    assoc_right: "Regroup addition",
-    distribute: "Distribute multiplication",
-    factor: "Factor a common term",
+  const lengthUnit = document.querySelector("#length-unit");
+  const englishSteps = n => n === 1 ? "step" : "steps";
+  const russianPlural = new Intl.PluralRules("ru");
+  const russianStepForms = { one: "шаг", few: "шага", many: "шагов", other: "шага" };
+  const russianSteps = n => russianStepForms[russianPlural.select(n)];
+  const translations = {
+    en: {
+      steps: englishSteps,
+      rules: {
+        assoc_left: "Regroup addition",
+        assoc_right: "Regroup addition",
+        distribute: "Distribute multiplication",
+        factor: "Factor a common term",
+      },
+      shortest: ["Shortest chain", "Every rewrite is legal and the chain matches the exact minimum."],
+      longer: n => ["Valid chain", "This chain uses " + n + " extra " + englishSteps(n) + " above the exact minimum."],
+      empty: ["Enter a chain", "Add the start, any intermediate expressions, and the target."],
+      endpoints: ["Endpoints do not match", "Use the start and target shown above in the selected direction."],
+      invalidStep: n => ["Step " + n + " is invalid", "That transition cannot be made with one legal rewrite. Check the operation and parentheses."],
+      edited: ["Chain edited", "Select Check chain to update the result."],
+    },
+    ru: {
+      steps: russianSteps,
+      rules: {
+        assoc_left: "Перегруппировка слагаемых",
+        assoc_right: "Перегруппировка слагаемых",
+        distribute: "Раскрытие скобок",
+        factor: "Вынесение общего множителя",
+      },
+      shortest: ["Кратчайшая цепочка", "Все шаги допустимы. Длина цепочки равна точному минимуму."],
+      longer: n => ["Корректная цепочка", "В цепочке на " + n + " " + russianSteps(n) + " больше, чем в кратчайшей."],
+      empty: ["Введите цепочку", "Добавьте начальное, промежуточные и целевое выражения."],
+      endpoints: ["Проверьте начало и конец", "Первое и последнее выражения должны соответствовать выбранному направлению."],
+      invalidStep: n => ["Шаг " + n + " недопустим", "За один шаг можно применить только одно разрешённое преобразование. Проверьте операцию и скобки."],
+      edited: ["Цепочка изменена", "Нажмите «Проверить цепочку», чтобы обновить результат."],
+    },
   };
+  const copy = translations[document.documentElement.lang] ?? translations.en;
   let reversed = false;
 
   function showEndpoints() {
@@ -67,7 +99,7 @@ if (typeof document !== "undefined") {
       const item = document.createElement("li");
       const expression = document.createElement("code");
       expression.textContent = step.target;
-      item.append(ruleLabels[step.rule], expression);
+      item.append(copy.rules[step.rule], expression);
       trace.append(item);
     }
     trace.hidden = !steps.length;
@@ -76,24 +108,20 @@ if (typeof document !== "undefined") {
   function runCheck(focusOnError = false) {
     const verdict = verifyRewriteChain(task, input.value, reversed);
     length.textContent = verdict.status === "valid" ? String(verdict.length) : "–";
+    lengthUnit.textContent = copy.steps(verdict.length ?? 0);
     showTrace(verdict.steps ?? []);
     switch (verdict.status) {
       case "valid":
-        if (verdict.excess === 0) {
-          showFeedback("valid", "Shortest chain", "Every rewrite is legal and the chain matches the exact minimum.");
-        } else {
-          const unit = verdict.excess === 1 ? "step" : "steps";
-          showFeedback("valid", "Valid chain", `This chain uses ${verdict.excess} extra ${unit} above the exact minimum.`);
-        }
+        showFeedback("valid", ...(verdict.excess === 0 ? copy.shortest : copy.longer(verdict.excess)));
         break;
       case "empty":
-        showFeedback("invalid", "Enter a chain", "Add the start, any intermediate expressions, and the target.");
+        showFeedback("invalid", ...copy.empty);
         break;
       case "endpoints":
-        showFeedback("invalid", "Endpoints do not match", "Use the start and target shown above in the selected direction.");
+        showFeedback("invalid", ...copy.endpoints);
         break;
       case "step":
-        showFeedback("invalid", `Step ${verdict.transition} is invalid`, "That transition cannot be made with one legal rewrite. Check the operation and parentheses.");
+        showFeedback("invalid", ...copy.invalidStep(verdict.transition));
         break;
     }
     if (focusOnError && verdict.status !== "valid") input.focus();
@@ -107,6 +135,7 @@ if (typeof document !== "undefined") {
 
   document.querySelector("#task-id").textContent = task.id;
   document.querySelector("#minimum").textContent = task.minimum;
+  document.querySelector("#minimum-unit").textContent = copy.steps(task.minimum);
   document.querySelector("#checker").addEventListener("submit", event => {
     event.preventDefault();
     runCheck(true);
@@ -123,8 +152,9 @@ if (typeof document !== "undefined") {
   input.addEventListener("input", () => {
     if (panel.dataset.state === "pending") return;
     length.textContent = "–";
+    lengthUnit.textContent = copy.steps(0);
     showTrace([]);
-    showFeedback("pending", "Chain edited", "Select Check chain to update the result.");
+    showFeedback("pending", ...copy.edited);
   });
 
   showEndpoints();

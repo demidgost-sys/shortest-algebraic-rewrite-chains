@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Проверьте цепочку алгебраических преобразований и сравните её длину с точным минимумом.">
+  <title>Проверка алгебраических доказательств</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../case-g0170.js" defer></script>
+  <script src="../demo.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <nav class="language-switch" aria-label="Язык демо">
+        <a href="../index.html" lang="en" hreflang="en">English</a>
+        <a href="index.html" lang="ru" hreflang="ru" aria-current="page">Русский</a>
+      </nav>
+      <h1>Проверка алгебраических доказательств</h1>
+      <p>Попробуйте задачу из исследования <cite>«Направление запроса и кратчайшие цепочки алгебраических переписываний»</cite>. Проверьте каждый шаг и сравните длину своей цепочки с точным минимумом.</p>
+    </header>
+
+    <section class="task" aria-labelledby="task-title">
+      <div class="task-heading">
+        <h2 id="task-title">Задача <code id="task-id">g0170</code></h2>
+        <button type="button" class="secondary" id="reverse">Сменить направление</button>
+      </div>
+      <dl class="terms">
+        <div>
+          <dt>Начальное выражение</dt>
+          <dd><code id="start"></code></dd>
+        </div>
+        <div>
+          <dt>Целевое выражение</dt>
+          <dd><code id="goal"></code></dd>
+        </div>
+      </dl>
+    </section>
+
+    <div class="workbench">
+      <form class="panel" id="checker">
+        <h2><label for="chain">Ваша цепочка</label></h2>
+        <p class="help" id="chain-help">Вводите по одному выражению на строку. Включите начальное и целевое выражения. Заключайте каждую операцию в скобки и пишите умножение через <code>*</code>.</p>
+        <div class="examples" role="group" aria-label="Примеры цепочек">
+          <button type="button" data-example="shortest">Кратчайшая цепочка</button>
+          <button type="button" data-example="longer">Два лишних шага</button>
+          <button type="button" data-example="invalid">Недопустимый переход</button>
+        </div>
+        <textarea id="chain" name="chain" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="chain-help"></textarea>
+        <button type="submit" class="primary">Проверить цепочку</button>
+      </form>
+
+      <section class="panel result" id="result" aria-labelledby="result-heading">
+        <h2 id="result-heading">Результат проверки</h2>
+        <dl class="metrics">
+          <div>
+            <dt>Точный минимум</dt>
+            <dd><span id="minimum"></span><span class="unit" id="minimum-unit">шага</span></dd>
+          </div>
+          <div>
+            <dt>Ваша цепочка</dt>
+            <dd><span id="length">–</span><span class="unit" id="length-unit">шагов</span></dd>
+          </div>
+        </dl>
+        <div class="feedback" id="feedback" role="status" aria-atomic="true"></div>
+        <ol class="trace" id="trace" aria-label="Проверенные преобразования" hidden></ol>
+      </section>
+    </div>
+
+    <footer>
+      <p>Проверка использует все допустимые переходы, достижимые в этой задаче. При поиске учитываются выражения с не более чем восемью вхождениями переменных.</p>
+      <a href="https://doi.org/10.5281/zenodo.24605755">Данные и проверщик на Python в Zenodo</a>
+      <noscript><p>Включите JavaScript, чтобы проверять цепочки на этой странице.</p></noscript>
+    </footer>
+  </main>
+</body>
+</html>

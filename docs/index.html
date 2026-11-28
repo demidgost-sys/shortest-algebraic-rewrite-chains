@@ -12,6 +12,10 @@
 <body>
   <main class="page">
     <header class="intro">
+      <nav class="language-switch" aria-label="Demo language">
+        <a href="index.html" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="ru/index.html" lang="ru" hreflang="ru">Русский</a>
+      </nav>
       <h1>Algebraic proof checker</h1>
       <p>Try a task from <cite>Prompt Direction and Shortest Algebraic Rewrite Chains</cite>. Check each rewrite and see how your chain compares with the exact minimum.</p>
     </header>
@@ -51,11 +55,11 @@
         <dl class="metrics">
           <div>
             <dt>Exact minimum</dt>
-            <dd><span id="minimum"></span><span class="unit">steps</span></dd>
+            <dd><span id="minimum"></span><span class="unit" id="minimum-unit">steps</span></dd>
           </div>
           <div>
             <dt>Your chain</dt>
-            <dd><span id="length">–</span><span class="unit">steps</span></dd>
+            <dd><span id="length">–</span><span class="unit" id="length-unit">steps</span></dd>
           </div>
         </dl>
         <div class="feedback" id="feedback" role="status" aria-atomic="true"></div>

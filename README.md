@@ -6,7 +6,7 @@ The repository includes the version 0.4 Zenodo release with 1,548 expression pai
 
 ## Try the checker
 
-After cloning or unzipping the repository, open [`docs/index.html`](docs/index.html) in a browser. Try the three example chains for task `g0170`, enter your own, or reverse the endpoints. The page runs offline and reports the first illegal transition or the number of extra steps. The browser data represents the full bounded component for that one task.
+Open the live demo in [English](https://demidgost-sys.github.io/shortest-algebraic-rewrite-chains/) or [Русский](https://demidgost-sys.github.io/shortest-algebraic-rewrite-chains/ru/). After cloning the repository, you can also open [`docs/index.html`](docs/index.html) or [`docs/ru/index.html`](docs/ru/index.html) offline. Try the three example chains for task `g0170`, enter your own, or reverse the endpoints. The checker reports the first illegal transition or the number of extra steps and uses the full bounded component for that one task.
 
 ## Reproduce the paper's reported comparisons
 
