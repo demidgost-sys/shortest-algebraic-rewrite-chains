@@ -1,0 +1,97 @@
+{
+  "attempt_verdicts": {
+    "endpoints": 167,
+    "size": 77,
+    "step": 517,
+    "truncated": 164,
+    "valid": 127
+  },
+  "charged_requests": 1052,
+  "comparisons": {
+    "any_valid": {
+      "by_size": {
+        "different": {
+          "fixed_forward": 0.21,
+          "joint_outcomes": {
+            "both": 39,
+            "neither": 150,
+            "only_fixed": 3,
+            "only_mixed": 8
+          },
+          "mixed": 0.235,
+          "pairs": 200
+        },
+        "equal": {
+          "fixed_forward": 0.25,
+          "joint_outcomes": {
+            "both": 44,
+            "neither": 130,
+            "only_fixed": 6,
+            "only_mixed": 20
+          },
+          "mixed": 0.32,
+          "pairs": 200
+        }
+      },
+      "difference": 0.0475,
+      "fixed_forward": 0.22999999999999998,
+      "interval_95": [
+        0.0175,
+        0.0775
+      ],
+      "mixed": 0.27749999999999997
+    },
+    "optimal": {
+      "by_size": {
+        "different": {
+          "fixed_forward": 0.205,
+          "joint_outcomes": {
+            "both": 38,
+            "neither": 151,
+            "only_fixed": 3,
+            "only_mixed": 8
+          },
+          "mixed": 0.23,
+          "pairs": 200
+        },
+        "equal": {
+          "fixed_forward": 0.22,
+          "joint_outcomes": {
+            "both": 38,
+            "neither": 136,
+            "only_fixed": 6,
+            "only_mixed": 20
+          },
+          "mixed": 0.29,
+          "pairs": 200
+        }
+      },
+      "difference": 0.0475,
+      "fixed_forward": 0.2125,
+      "interval_95": [
+        0.02,
+        0.0775
+      ],
+      "mixed": 0.26
+    }
+  },
+  "completed_pairs": 400,
+  "coverage_by_slot": {
+    "F1": {
+      "checked": 343,
+      "incomplete": 57
+    },
+    "F2": {
+      "checked": 270,
+      "incomplete": 56,
+      "skipped": 74
+    },
+    "R1": {
+      "checked": 275,
+      "incomplete": 51,
+      "skipped": 74
+    }
+  },
+  "recorded_slots": 1200,
+  "skipped_requests": 148
+}

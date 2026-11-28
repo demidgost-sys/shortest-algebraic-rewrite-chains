@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Check an algebraic rewrite chain against the exact minimum for a published benchmark task.">
+  <title>Algebraic proof checker</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="case-g0170.js" defer></script>
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <h1>Algebraic proof checker</h1>
+      <p>Try a task from <cite>Prompt Direction and Shortest Algebraic Rewrite Chains</cite>. Check each rewrite and see how your chain compares with the exact minimum.</p>
+    </header>
+
+    <section class="task" aria-labelledby="task-title">
+      <div class="task-heading">
+        <h2 id="task-title">Task <code id="task-id">g0170</code></h2>
+        <button type="button" class="secondary" id="reverse">Reverse direction</button>
+      </div>
+      <dl class="terms">
+        <div>
+          <dt>Start</dt>
+          <dd><code id="start"></code></dd>
+        </div>
+        <div>
+          <dt>Target</dt>
+          <dd><code id="goal"></code></dd>
+        </div>
+      </dl>
+    </section>
+
+    <div class="workbench">
+      <form class="panel" id="checker">
+        <h2><label for="chain">Your chain</label></h2>
+        <p class="help" id="chain-help">Enter one fully parenthesized expression per line, including the start and target. Use <code>*</code> for multiplication.</p>
+        <div class="examples" role="group" aria-label="Example chains">
+          <button type="button" data-example="shortest">Shortest chain</button>
+          <button type="button" data-example="longer">Two extra steps</button>
+          <button type="button" data-example="invalid">Illegal shortcut</button>
+        </div>
+        <textarea id="chain" name="chain" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="chain-help"></textarea>
+        <button type="submit" class="primary">Check chain</button>
+      </form>
+
+      <section class="panel result" id="result" aria-labelledby="result-heading">
+        <h2 id="result-heading">Verification</h2>
+        <dl class="metrics">
+          <div>
+            <dt>Exact minimum</dt>
+            <dd><span id="minimum"></span><span class="unit">steps</span></dd>
+          </div>
+          <div>
+            <dt>Your chain</dt>
+            <dd><span id="length">–</span><span class="unit">steps</span></dd>
+          </div>
+        </dl>
+        <div class="feedback" id="feedback" role="status" aria-atomic="true"></div>
+        <ol class="trace" id="trace" aria-label="Verified rewrites" hidden></ol>
+      </section>
+    </div>
+
+    <footer>
+      <p>The page uses every legal single rewrite reachable from this task under the benchmark rules. The search allows expressions with up to eight variable occurrences.</p>
+      <a href="https://doi.org/10.5281/zenodo.24605755">Data and Python checker on Zenodo</a>
+      <noscript><p>Enable JavaScript to check a chain in this page.</p></noscript>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,73 @@
+{
+  "artifact": "verified-zenodo-candidate-v0.4",
+  "data_review_sha256": "3f4a6576a90bd3813ba96c4f60f520d48c7251d40306844f22866a61a0d66488",
+  "file_sha256": {
+    "LICENSE-MIT.txt": "698519e7a2975d9543039b4534e3cbc571a62b38759b57bbddf49133934a881c",
+    "LICENSES.md": "9ab6c7184c230e04ad6eb1779e5f42e0580a45b6496ab5bea9c6c0753d1fcaf4",
+    "README.md": "14d9b3425fc81e032c88a877c9613c9b31198d7f01449784fe56a6f66ea77c89",
+    "analysis/gpt_oss_depth_data.py": "819b0c8df52474fd745639e1f885e02f44ec620e72e276b0fd3fb6195cf6db09",
+    "analysis/verified_article_artifact.py": "65865ebdf46c4fb352e249d2e96ae0c1f28051f48c50dc39b0c0ebc72d46e450",
+    "experiments/__init__.py": "e64a02fb20b9871a7ed7a00d04e1a87c9eb0c99dd2f53a26dc5796627d24b224",
+    "experiments/calibration.py": "07c04b80552260474e0bdf654a3aeeb0f55a8329052341b6342ffb34b5d0360e",
+    "experiments/confirm_gpt_oss_d2_analysis.py": "31bea9fb22caadc30f83abd74ccd1b6eddcab3b9c8c9cf9ddb4791978eb47fc7",
+    "experiments/confirm_gpt_oss_d2_design.py": "3d448f1a2aa8f7c5c24103a1b4cef9c80a60045c5e2256057ded5f8fcae46a65",
+    "experiments/confirm_gpt_oss_d2_io.py": "c15b5223caae3aff357a200669423e9e8a53df79143c4e528848426be7b490ed",
+    "experiments/confirm_gpt_oss_d2_run.py": "77151daa0dab2dc3fe3918143891ccd83bdf36781e748e828ccd4f0f7d2b1a90",
+    "experiments/confirm_gpt_oss_d2_supervise.py": "cc48d61a8aa18a682a4549dfa4ba8db92296f192489061b63969d5f8864eb2e4",
+    "experiments/heldout.py": "21c1a57034f583bf0b7651067b42697299a858b94dcbcbf8beef047af0eadb0a",
+    "experiments/model_run.py": "8f849b1906a68066adbb77fda7897c8ec4e6993745f222b0dce27c3f8aca39f4",
+    "experiments/ollama.py": "2c0f2c4ea6a68a1bf1dcf97a09c475bed26e44e149e3b179f4402097b264a9f3",
+    "experiments/paired.py": "35ff340414fae2adc2ec9d8245f003c58c51bd628b069f175c61f4c909e12268",
+    "experiments/replication_calibration.py": "ca41595f71494ecc8350429e4139c6fe0c1e4bdb36f7b70288d6d6a340b1263a",
+    "experiments/replication_chat_screen.py": "bcd9bfbb0f4fe4b9d8106b3f416c74a4b554d7403e03b3c91332b7df0ab992d7",
+    "experiments/replication_gpt_oss_d3_design.py": "07ac246fbcf1503120c4b75ff1273a3c01b0af9c6352ecb97eabb446b2106f20",
+    "experiments/replication_gpt_oss_d3_run.py": "f8ae2e320905fa523a4d93e26c3d5617ffdbc86c533265cb3819b1e53cbade82",
+    "experiments/replication_gpt_oss_depth.py": "923603f35482584255fc538b9886a4edb1520fb297d19e3acb65690ca6be7ceb",
+    "experiments/replication_pilot_design.py": "a6934bd9616fe3962bdb0585f977c7adaeb03443ef39885becf088e1acfcfdb3",
+    "experiments/replication_pilot_run.py": "e826a7d2c5f5c235deb5f72996c4ea0a5546385f131c44a703d84f3acd368b5a",
+    "experiments/replication_screen.py": "20d16aceb468a5e92a2468545fac4eb621571e02d0d8357c0ce3a064189546d1",
+    "gpt-oss/distance-comparison/bootstrap.json": "9924846cfafca929de515be34a6c266e94fff55a155b2a70cda51e5318458efa",
+    "gpt-oss/distance-comparison/expected.json": "3262184bf16f819cff9470941c19b4f9e4fad5b1ab9407a14bf475c3e08c9d8b",
+    "gpt-oss/distance-comparison/outcomes.json": "9606614608afee6dbd871eb60d0969abeaf9c6d432b00ad420229578da512e63",
+    "gpt-oss/distance-comparison/tasks.json": "92b3c257e788ea293e01465283c1be8df78ba5afa5c81418fa4580c56ea35fc3",
+    "gpt-oss/distance-two/bootstrap.json": "b0bb66881f05c74cdb8ae2a2f10113db4add7560ea90e99acbb8bfe932a3a1e4",
+    "gpt-oss/distance-two/expected.json": "2e487e9b59e7f52dc4d69823393cf19732019f95efd7cf75a8680ac277edd963",
+    "gpt-oss/distance-two/outcomes.json": "5f36385ba4af23e0fe19f91d42544a2a54d4a1ed52f3d55b76a48cdd748b71ac",
+    "gpt-oss/distance-two/tasks.json": "915d72544b93535581f33b50c348d8277c5ca625065ce31eb0a6e1c2f7fc632b",
+    "proof_length/__init__.py": "d8f8d1aac6e13a9b226effbf1a08b81afb8468d0b8a797436cf307fbf4d03c42",
+    "proof_length/algebra.py": "ef0e5684a22fc688f7ea22b1e00827a6f67f701c8b8c3961aecf674261e4d500",
+    "proof_length/evaluate.py": "811512ed8ec62a7d49330eef18d000cc927a555151803d0825791ded743b0e03",
+    "proof_length/oracle.py": "da61f0f9dde9cbca38971ebcfd0bd4aeb23dc015be222436f1f3dbcb81e843bc",
+    "proof_length/pilot.py": "a9c3f7467d5b8be93b5a696969342fb137a2d446740e61bb9c55236bc89f9e80",
+    "tasks.json": "d985f8cea6431821d1de9ee6cac62e3df9fa2e2892ee8a8a44a31c20e98b3d95",
+    "verified-outcomes/README.md": "66036b444941effc7ff4ca3ac476e7fd93dbbe1417d85cec8785a5597864b5d6",
+    "verified-outcomes/analysis.json": "f13f244cdb50353b0fb1346e29a788f215a0aaf39dcaf9ccd5f59ed261c529d2",
+    "verified-outcomes/outcomes.jsonl": "202f12c175e8a6e9ae1d861ea9dcb8276987747a6b0634e76781fb8c30d8f94f",
+    "verified-outcomes/provenance.json": "f2073c2a3a109e793ac9d1b0266125e3b53b441c5159342176a07a9422e5a4b3",
+    "verified-outcomes/verified_outcomes.py": "66a66a7fd104b94fad0797c8a952edbffdd956a9278ec0fb95cd6f68e69a28ad",
+    "verified-reverse/README.md": "018229ac7de2837b60cdaf2fa8fd1b6ecfa2f82738e829e311aa07be6b6a6406",
+    "verified-reverse/analysis.json": "e860a364c1e73bba9a0228b88287c3821710bd2683c0f455b09e385ce591db13",
+    "verified-reverse/outcomes.jsonl": "f74fbeb3bd21c834b4499f7d23ee6c6db6fb0bae096dcc2c9cddb3dac8086478",
+    "verified-reverse/provenance.json": "b1825e2f8beb6fe146406881a8e17348496715b8061648d7ee49e949aca18646",
+    "verified-reverse/verified_reverse.py": "cd87ecc95e2fb0f3139434a47f001d9a9f0f676f13ad9807d53b3a842cf1530b"
+  },
+  "gpt_oss_source_sha256": {
+    "confirm-gpt-oss-d2-v0.1-amendment-1": {
+      "prereg.json": "f181c71dc77a3de9e86f6e873dbfc57a7cb556a0da83c6d5380feae263d0054f",
+      "run/attempts.jsonl": "a282d9123e2ec33f7d9ea47ecf82e2d79c16960b1af84c060a23256f684a860a",
+      "schedule.json": "f9b39fe8e1b1aa6c915237b43d5f855c00fc60f61020a64b06b79408622460bd",
+      "tasks.json": "5a3de2c8b853d6006b28602d2160225322375cb2e0a42ed8eddf19a46d9f6398"
+    },
+    "replication-gpt-oss-depth-v0.1": {
+      "prereg.json": "60efc4890ddc89ce8f71362da96132b29fbf46354e0357333d830f4718e00b35",
+      "run/attempts.jsonl": "1eea98106e6a4e186f238d49effea992fddd899266ddfe1f4edb5abe2db5f4b4",
+      "schedule.json": "9b6def887aa2a5910c545d2e0b97e348074ed977138d41016ff7d84e221a8aed",
+      "tasks.json": "56b8e49609348dd8d22691e5e5fa2ee74b956c6fdf3ae63b515b31e8a66c7c92"
+    }
+  },
+  "task_pairs": {
+    "distance-comparison": 348,
+    "distance-two": 800,
+    "qwen": 400
+  }
+}

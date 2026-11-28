@@ -1,0 +1,11 @@
+cff-version: "1.2.0"
+message: "If you use these data or the accompanying checker, please cite the archived dataset version."
+type: dataset
+title: "Shortest Algebraic Rewrite Chains: Certified Tasks and Verified Outcomes"
+authors:
+  - given-names: Demid
+    family-names: Valiullin
+version: "0.4"
+date-released: "2026-11-27"
+doi: "10.5281/zenodo.24605755"
+url: "https://doi.org/10.5281/zenodo.24605755"

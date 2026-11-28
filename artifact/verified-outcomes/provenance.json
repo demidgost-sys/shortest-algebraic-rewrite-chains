@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "model_digest": "bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+  "package_sha256": {
+    "README.md": "66036b444941effc7ff4ca3ac476e7fd93dbbe1417d85cec8785a5597864b5d6",
+    "analysis.json": "f13f244cdb50353b0fb1346e29a788f215a0aaf39dcaf9ccd5f59ed261c529d2",
+    "outcomes.jsonl": "202f12c175e8a6e9ae1d861ea9dcb8276987747a6b0634e76781fb8c30d8f94f",
+    "verified_outcomes.py": "66a66a7fd104b94fad0797c8a952edbffdd956a9278ec0fb95cd6f68e69a28ad"
+  },
+  "python_version_at_export": "3.12.10",
+  "reference": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261204,
+    "distance": 2,
+    "maximum_leaves": 8
+  },
+  "source_sha256": {
+    "CONFIRM_D2.md": "a623bb5fe27be80a4352451e2ac8f2eec54920b77ba0371aad2d0eba6e4f5468",
+    "confirm-d2-v0.1/analysis.json": "b87c9750d7a95d11e2035cd2209dc387d94f4eb1dffaf71167f75c06b38dae66",
+    "confirm-d2-v0.1/prereg.json": "fea122be904192f1336a790dc532cd49056dba596279306e85e161f015860274",
+    "confirm-d2-v0.1/run/attempts.jsonl": "7bfdc54bd2d8e797e6ff252244f51fd775d28ce6f4689ef59a149f9853781cd9",
+    "confirm-d2-v0.1/schedule.json": "68cc1205a7ce3ce341220fcad72d9d5ecc9731fef2ed7c9f92f23a2156451c13",
+    "confirm-d2-v0.1/tasks.json": "d985f8cea6431821d1de9ee6cac62e3df9fa2e2892ee8a8a44a31c20e98b3d95",
+    "experiments/calibration.py": "07c04b80552260474e0bdf654a3aeeb0f55a8329052341b6342ffb34b5d0360e",
+    "experiments/confirm_d2.py": "96d4ed395e26b72dff5136c841057a3728915109598cf8cdfbdee1b0cd3cfb4d",
+    "experiments/confirm_design.py": "136429d9840529cb4ae7b4fd87d9d72188bea1f18298e15f3bb814a40314dabb",
+    "experiments/heldout.py": "21c1a57034f583bf0b7651067b42697299a858b94dcbcbf8beef047af0eadb0a",
+    "experiments/model_run.py": "8f849b1906a68066adbb77fda7897c8ec4e6993745f222b0dce27c3f8aca39f4",
+    "experiments/ollama.py": "2c0f2c4ea6a68a1bf1dcf97a09c475bed26e44e149e3b179f4402097b264a9f3",
+    "experiments/paired.py": "35ff340414fae2adc2ec9d8245f003c58c51bd628b069f175c61f4c909e12268",
+    "proof_length/algebra.py": "ef0e5684a22fc688f7ea22b1e00827a6f67f701c8b8c3961aecf674261e4d500",
+    "proof_length/evaluate.py": "811512ed8ec62a7d49330eef18d000cc927a555151803d0825791ded743b0e03",
+    "proof_length/oracle.py": "da61f0f9dde9cbca38971ebcfd0bd4aeb23dc015be222436f1f3dbcb81e843bc",
+    "proof_length/pilot.py": "a9c3f7467d5b8be93b5a696969342fb137a2d446740e61bb9c55236bc89f9e80"
+  }
+}

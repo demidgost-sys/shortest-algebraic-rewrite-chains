@@ -1,0 +1,9050 @@
+[
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0001",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0002",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0003",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0004",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0005",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0006",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0007",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0008",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0009",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0010",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      }
+    },
+    "id": "gd0011",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0012",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0013",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0014",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0015",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0016",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0017",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0018",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0019",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0020",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0021",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0022",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0023",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0024",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0025",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0026",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0027",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0028",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0029",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0030",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0031",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0032",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 2,
+        "length": 5,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0033",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0034",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0035",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0036",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0037",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0038",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0039",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0040",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0041",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0042",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0043",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0044",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0045",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0046",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0047",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0048",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0049",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0050",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0051",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0052",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0053",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0054",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0055",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0056",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0057",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0058",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0059",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0060",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0061",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0062",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0063",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0064",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0065",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0066",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0067",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0068",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0069",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0070",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0071",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0072",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0073",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0074",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0075",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0076",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0077",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0078",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0079",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0080",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0081",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0082",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0083",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0084",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0085",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0086",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0087",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0088",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0089",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0090",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0091",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0092",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0093",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0094",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0095",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0096",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0097",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0098",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0099",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0100",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0101",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0102",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0103",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0104",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0105",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0106",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0107",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0108",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0109",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0110",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0111",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0112",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0113",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0114",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0115",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0116",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0117",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0118",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0119",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0120",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0121",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0122",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0123",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      }
+    },
+    "id": "gd0124",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0125",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0126",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0127",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0128",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0129",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0130",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0131",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0132",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0133",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0134",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0135",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0136",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0137",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0138",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0139",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0140",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0141",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0142",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0143",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0144",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0145",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0146",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0147",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0148",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0149",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0150",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0151",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0152",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0153",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0154",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0155",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0156",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0157",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0158",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0159",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0160",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0161",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0162",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0163",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0164",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0165",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0166",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0167",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0168",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0169",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0170",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0171",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0172",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0173",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0174",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0175",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0176",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0177",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0178",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0179",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 3,
+        "length": 6,
+        "status": "valid"
+      }
+    },
+    "id": "gd0180",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0181",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0182",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0183",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0184",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0185",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0186",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0187",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0188",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0189",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0190",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0191",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0192",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0193",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0194",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0195",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0196",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0197",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0198",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0199",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0200",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0201",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0202",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0203",
+    "truncations_at_token_limit": 4
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      }
+    },
+    "id": "gd0204",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0205",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0206",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0207",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0208",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0209",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0210",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0211",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0212",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0213",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0214",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0215",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0216",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0217",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0218",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0219",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0220",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0221",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0222",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      }
+    },
+    "id": "gd0223",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0224",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0225",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0226",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0227",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0228",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0229",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0230",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0231",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0232",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0233",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0234",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0235",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0236",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0237",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0238",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0239",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0240",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0241",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0242",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0243",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0244",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0245",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0246",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0247",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0248",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0249",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0250",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0251",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0252",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0253",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0254",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0255",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0256",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0257",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0258",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0259",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0260",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0261",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0262",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0263",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0264",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0265",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0266",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0267",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0268",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0269",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0270",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0271",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      }
+    },
+    "id": "gd0272",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0273",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0274",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0275",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0276",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0277",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0278",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0279",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0280",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0281",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0282",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0283",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0284",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0285",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0286",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0287",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0288",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 2,
+        "length": 4,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0289",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0290",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0291",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0292",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0293",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0294",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0295",
+    "truncations_at_token_limit": 4
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      }
+    },
+    "id": "gd0296",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0297",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 3,
+        "length": 5,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0298",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0299",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0300",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0301",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0302",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0303",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": 2,
+        "length": 5,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0304",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0305",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0306",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0307",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0308",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0309",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      }
+    },
+    "id": "gd0310",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0311",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0312",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0313",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0314",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0315",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0316",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0317",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0318",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0319",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0320",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0321",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0322",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0323",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0324",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0325",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0326",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0327",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0328",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0329",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0330",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0331",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      }
+    },
+    "id": "gd0332",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0333",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0334",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0335",
+    "truncations_at_token_limit": 3
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0336",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0337",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0338",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "no_chain"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "size"
+      }
+    },
+    "id": "gd0339",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0340",
+    "truncations_at_token_limit": 2
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0341",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      }
+    },
+    "id": "gd0342",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 4,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "endpoints"
+      }
+    },
+    "id": "gd0343",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      }
+    },
+    "id": "gd0344",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      }
+    },
+    "id": "gd0345",
+    "truncations_at_token_limit": 0
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 1,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 2,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0346",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "F2": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R1": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0347",
+    "truncations_at_token_limit": 1
+  },
+  {
+    "attempts": {
+      "F1": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      },
+      "F2": {
+        "excess": null,
+        "length": null,
+        "status": "step"
+      },
+      "R1": {
+        "excess": 0,
+        "length": 3,
+        "status": "valid"
+      },
+      "R2": {
+        "excess": null,
+        "length": null,
+        "status": "truncated"
+      }
+    },
+    "id": "gd0348",
+    "truncations_at_token_limit": 2
+  }
+]

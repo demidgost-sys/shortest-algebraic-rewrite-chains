@@ -1,0 +1,5 @@
+{
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261275,
+  "threshold_pp": 5
+}

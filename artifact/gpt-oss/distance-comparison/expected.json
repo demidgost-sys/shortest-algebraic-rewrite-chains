@@ -1,0 +1,59 @@
+{
+  "by_distance": {
+    "2": {
+      "interval_95_simultaneous": [
+        -0.04310344827586207,
+        0.07614942528735633
+      ],
+      "intervals_vs_fixed_repeats": {
+        "forward_repeat": [
+          -0.04310344827586207,
+          0.07614942528735633
+        ],
+        "reverse_repeat": [
+          -0.011494252873563218,
+          0.1206896551724138
+        ]
+      },
+      "mixed_minus_stronger_repeat": 0.012931034482758674,
+      "strategy_rates": {
+        "forward_repeat": 0.735632183908046,
+        "mixed": 0.7485632183908046,
+        "reverse_repeat": 0.6954022988505747
+      },
+      "tasks": 174,
+      "threshold_5pp": "unresolved"
+    },
+    "3": {
+      "interval_95_simultaneous": [
+        -0.09339080459770115,
+        0.03735632183908046
+      ],
+      "intervals_vs_fixed_repeats": {
+        "forward_repeat": [
+          -0.09339080459770115,
+          0.03735632183908046
+        ],
+        "reverse_repeat": [
+          -0.010057471264367816,
+          0.1286009339080465
+        ]
+      },
+      "mixed_minus_stronger_repeat": -0.02873563218390801,
+      "strategy_rates": {
+        "forward_repeat": 0.3793103448275862,
+        "mixed": 0.3505747126436782,
+        "reverse_repeat": 0.29310344827586204
+      },
+      "tasks": 174,
+      "threshold_5pp": "excluded"
+    }
+  },
+  "depth_interaction": {
+    "estimate": -0.041666666666666685,
+    "interval_95_simultaneous": [
+      -0.16954022988505746,
+      0.08045977011494254
+    ]
+  }
+}

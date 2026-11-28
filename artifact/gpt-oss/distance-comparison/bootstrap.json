@@ -1,0 +1,12 @@
+{
+  "bootstrap_draws": 10000,
+  "generation_seeds": {
+    "bootstrap": 20261305,
+    "requests": 20261304,
+    "slot_order": 20261303,
+    "task_order": 20261302,
+    "tasks": 20261301
+  },
+  "pairs_per_stratum": 87,
+  "simultaneous_contrast_tail": 0.00625
+}

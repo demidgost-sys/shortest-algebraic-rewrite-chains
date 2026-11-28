@@ -1,0 +1,79 @@
+{
+  "comparisons": {
+    "fixed_forward": {
+      "by_size": {
+        "different": {
+          "fixed_forward": 0.205,
+          "joint_outcomes": {
+            "both": 38,
+            "neither": 151,
+            "only_fixed": 3,
+            "only_mixed": 8
+          },
+          "mixed": 0.23,
+          "pairs": 200
+        },
+        "equal": {
+          "fixed_forward": 0.22,
+          "joint_outcomes": {
+            "both": 38,
+            "neither": 136,
+            "only_fixed": 6,
+            "only_mixed": 20
+          },
+          "mixed": 0.29,
+          "pairs": 200
+        }
+      },
+      "difference": 0.0475,
+      "fixed_forward": 0.2125,
+      "interval_95": [
+        0.02,
+        0.0775
+      ],
+      "mixed": 0.26
+    },
+    "fixed_reverse": {
+      "by_size": {
+        "different": {
+          "fixed_forward": 0.205,
+          "fixed_reverse": 0.08,
+          "joint_outcomes": {
+            "both": 12,
+            "neither": 150,
+            "only_mixed": 34,
+            "only_reverse": 4
+          },
+          "mixed": 0.23,
+          "pairs": 200
+        },
+        "equal": {
+          "fixed_forward": 0.22,
+          "fixed_reverse": 0.195,
+          "joint_outcomes": {
+            "both": 36,
+            "neither": 139,
+            "only_mixed": 22,
+            "only_reverse": 3
+          },
+          "mixed": 0.29,
+          "pairs": 200
+        }
+      },
+      "difference": 0.1225,
+      "fixed_forward": 0.2125,
+      "fixed_reverse": 0.1375,
+      "interval_95": [
+        0.085,
+        0.16
+      ],
+      "mixed": 0.26
+    }
+  },
+  "optimal_counts": {
+    "fixed_forward": 85,
+    "fixed_reverse": 55,
+    "mixed": 104
+  },
+  "pairs": 400
+}

@@ -1,0 +1,34 @@
+{
+  "format_version": 1,
+  "model_digest": "bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+  "package_sha256": {
+    "README.md": "018229ac7de2837b60cdaf2fa8fd1b6ecfa2f82738e829e311aa07be6b6a6406",
+    "analysis.json": "e860a364c1e73bba9a0228b88287c3821710bd2683c0f455b09e385ce591db13",
+    "outcomes.jsonl": "f74fbeb3bd21c834b4499f7d23ee6c6db6fb0bae096dcc2c9cddb3dac8086478",
+    "verified_reverse.py": "cd87ecc95e2fb0f3139434a47f001d9a9f0f676f13ad9807d53b3a842cf1530b"
+  },
+  "python_version_at_export": "3.12.10",
+  "reference": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seeds": {
+      "fixed_forward": 20261204,
+      "fixed_reverse": 20261205
+    },
+    "distance": 2,
+    "maximum_leaves": 8
+  },
+  "replay_code_sha256": {
+    "experiments/confirm_d2.py": "96d4ed395e26b72dff5136c841057a3728915109598cf8cdfbdee1b0cd3cfb4d",
+    "experiments/confirm_reverse.py": "25c3d10aef1401aa2503eeb8c64ce4946c215ef23c64c049fc250469259ce150",
+    "proof_length/evaluate.py": "811512ed8ec62a7d49330eef18d000cc927a555151803d0825791ded743b0e03"
+  },
+  "source_sha256": {
+    "confirm-d2-v0.1/analysis.json": "b87c9750d7a95d11e2035cd2209dc387d94f4eb1dffaf71167f75c06b38dae66",
+    "confirm-d2-v0.1/prereg.json": "fea122be904192f1336a790dc532cd49056dba596279306e85e161f015860274",
+    "confirm-d2-v0.1/run/attempts.jsonl": "7bfdc54bd2d8e797e6ff252244f51fd775d28ce6f4689ef59a149f9853781cd9",
+    "confirm-reverse-v0.1/analysis.json": "94fc84f40a786e8de6c93b6d10bac76df524265881ec4651f62f26832f1a1f9b",
+    "confirm-reverse-v0.1/prereg.json": "c7c4703ed3db95eb60218d6b2963abebad392c3bee1516d70a56b1afcb24492e",
+    "confirm-reverse-v0.1/run/attempts.jsonl": "6647f1c5e6f84ec82ae5a3d964964b84e7e56e2968eb76bf97fb7827dc3ec5fe",
+    "confirm-reverse-v0.1/schedule.json": "c7c3f333bfe0c12303e73ad3ad66b5bf1d7cc5b4054c591c1c1488014f626658"
+  }
+}
