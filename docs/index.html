@@ -18,6 +18,7 @@
       </nav>
       <h1>Algebraic proof checker</h1>
       <p>Try a task from <cite>Prompt Direction and Shortest Algebraic Rewrite Chains</cite>. Check each rewrite and see how your chain compares with the exact minimum.</p>
+      <a href="#reproduce">Reproduce the study results</a>
     </header>
 
     <section class="task" aria-labelledby="task-title">
@@ -67,9 +68,15 @@
       </section>
     </div>
 
+    <section class="panel reproduction" id="reproduce" aria-labelledby="reproduce-title">
+      <h2 id="reproduce-title">Reproduce the study results</h2>
+      <p>Download and extract the <a href="https://doi.org/10.5281/zenodo.24605755">Zenodo archive, version 0.4</a>. Run this command from the extracted directory with Python 3.12.</p>
+      <pre><code>python -B -m analysis.verified_article_artifact reproduce</code></pre>
+      <p>The output should confirm 1,548 task pairs, 3,096 directional certificates, 4,592 GPT-OSS verdicts, and two Qwen analyses. The command recomputes the estimates offline from the saved verdicts.</p>
+    </section>
+
     <footer>
       <p>The page uses every legal single rewrite reachable from this task under the benchmark rules. The search allows expressions with up to eight variable occurrences.</p>
-      <a href="https://doi.org/10.5281/zenodo.24605755">Data and Python checker on Zenodo</a>
       <noscript><p>Enable JavaScript to check a chain in this page.</p></noscript>
     </footer>
   </main>

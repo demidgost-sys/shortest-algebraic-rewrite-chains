@@ -156,8 +156,17 @@ textarea[aria-invalid="true"] { border-color: var(--error); }
 .trace { margin: 0.875rem 0 0; padding-left: 1.5rem; color: var(--muted); font-size: 0.9375rem; }
 .trace li + li { margin-top: 0.5rem; }
 .trace code { display: block; color: var(--ink); overflow-wrap: anywhere; }
+.reproduction { margin-top: 1rem; }
+.reproduction p { max-width: 46rem; color: var(--muted); }
+.reproduction pre {
+  margin: 0.75rem 0;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background: var(--paper);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
 footer { margin-top: 1.5rem; max-width: 47rem; color: var(--muted); }
-footer a { display: inline-block; margin-top: 0.5rem; font-weight: 650; }
 
 @media (max-width: 48rem) {
   .workbench { grid-template-columns: minmax(0, 1fr); }
