@@ -8,6 +8,18 @@ The repository includes the version 0.4 Zenodo release with 1,548 expression pai
 
 Open the live demo in [English](https://demidgost-sys.github.io/shortest-algebraic-rewrite-chains/) or [Русский](https://demidgost-sys.github.io/shortest-algebraic-rewrite-chains/ru/). After cloning the repository, you can also open [`docs/index.html`](docs/index.html) or [`docs/ru/index.html`](docs/ru/index.html) offline. Try the three example chains for task `g0170`, enter your own, or reverse the endpoints. The checker reports the first illegal transition or the number of extra steps and uses the full bounded component for that one task.
 
+### A one-minute review of `g0170`
+
+Keep the start and goal fixed. Change only the intermediate lines.
+
+| Chain | Expected result | What this checks |
+| --- | --- | --- |
+| Two legal moves | Valid, zero extra moves | The reference minimum is reachable. |
+| First move, undo it, then use the two-move chain | Valid, two extra moves | A detour affects length even when every move is legal. |
+| Delete the middle line from the shortest chain | Invalid first move | Equal endpoints alone do not justify a single rewrite. |
+
+I chose to measure validity and length separately. Codex helped with implementation and analysis. To review the distinction, try changing one line in the [demo](https://demidgost-sys.github.io/shortest-algebraic-rewrite-chains/) and predict which transition the checker will flag.
+
 ## Reproduce the paper's reported comparisons
 
 From the root of the repository, run this with Python 3.12.
